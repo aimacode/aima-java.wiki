@@ -15,7 +15,7 @@ Rewrite of Chapter 7's propositional logic infrastructure and associated algorit
 This is based on the following sub-project releases:
 * aima-core (0.11.0) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aima-core/README.txt).
 * aima-gui (1.0.9) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aima-gui/README.txt).
-* aimax-osm (2.0.3) : see - [README.txt for details]https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aimax-osm/README.txt).
+* aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
 
 # Bug Report - Acknowledgments
