@@ -1,6 +1,6 @@
 Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and Ravi(magesmail@yahoo.com).
 
-## Project Organization
+### Project Organization
 * This project is now organized into 4 sub-projects:
     * aima-core : contains all the implemented algorithms described in AIMA3e.
     * aima-gui : contains the GUI and command line demo applications. This project is dependent on aima-core.
@@ -8,7 +8,7 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
     * aima-all : is the master project, used by aima-java developers, for creating releases.
 * Sub-Project directory organization is based on the standard [Maven directory layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html).
 
-## Current Release: 1.8.0-Chp7-Rewrite
+### Current Release: 1.8.0-Chp7-Rewrite
 1.8.0-Chp7-Rewrite : 10 Aug 2014 :<br>
 Rewrite of Chapter 7's propositional logic infrastructure and associated algorithms.
 This is based on the following sub-project releases:
@@ -17,7 +17,7 @@ This is based on the following sub-project releases:
 * aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
 
-## Help
+### Help
 If you need any help with the java code, do write to me at (ctjoreilly@gmail.com).
 
 I am happy to receive any mails/bug reports and generally respond within a day, 
@@ -33,7 +33,7 @@ When you send in a bug report please include:
 
 Doing so gets you added to the "Bug Report - Acknowledgments" list :-), Happy Hacking!  
 
-## Bug Report - Acknowledgments
+### Bug Report - Acknowledgments
 The following people sent in excellent comments and bug reports. Thank you!!!!<br>
 * Kevin O'Connor, PhD student Heriot-Watt University, Issues 76 and 77<br>
 * Ramiro Varela, Associate Professor University of Oviedo, Issues 74 and 75<br>
@@ -60,7 +60,7 @@ The following people sent in excellent comments and bug reports. Thank you!!!!<b
 * Nils Knoblauch (Project Manager, Camline) - winner of the No Prize for the best bug report! Thanks!<br>
 * Phil Snowberger, Artificial Intelligence and Robotics Laboratory, University of Notre Dame<br>
 
-## Change History (updated in reverse chronological order)
+### Change History (updated in reverse chronological order)
 1.7.0-Chp4-Complete : 09 Oct 2012 :<br>
 Addition of And-Or-Search-Graph algorithm from chapter 4 and a Nondeterministic Vacuum Environment to the Vacuum GUI. Also, the Genetic Algorithm was reimplemented in order to make it easier to use/extend.
 This is based on the following sub-project releases:
