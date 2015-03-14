@@ -22,12 +22,14 @@ It only depends on having a <a href="http://www.oracle.com/technetwork/java/java
 for running its test suite (the required library .jar files are included in the project's /lib directory). The `aima-gui` project depends on `aima-core` and contains example GUI and command line demonstrations of the algorithms defined in `aima-core`. The `aimax-osm` project is an extension project that demonstrates 
 how the core algorithms can be used to create Navigation Applications using map data provided by the <a href="http://www.openstreetmap.org/">Open Street Maps</a> project.
 
-The following instructions detail how to work with the provided projects via the command line using the <a href="http://ant.apache.org/">Ant</a> build system or by using one of the <a href="http://www.eclipse.org/">Eclipse</a> or <a href="https://www.jetbrains.com/idea/">IntelliJ</a> integrated development environments. Once you have everything setup correctly, example programs can be found in:<br>
+The following instructions detail how to work with the provided projects:
+* [[Using Eclipse IDE|AIMA3e Using Eclipse IDE]].
+* [[Using IntelliJ IDEA|AIMA3e Using IntelliJ IDEA]].
+* [[Using Ant|AIM3e Using Ant]] from the command line.
+
+Once you have everything setup correctly, example programs can be found in:<br>
 * aima-gui/src/main/java/aima/gui/applications/
 * aima-gui/src/main/java/aima/gui/demo (for command line demos)
 * aimax-osm/src/main/java/aimax/osm/applications
 
-Instructions:
-* Using Ant
-* Using Eclipse IDE
-* Using IntelliJ IDEA
+
