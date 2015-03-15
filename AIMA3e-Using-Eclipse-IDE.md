@@ -9,5 +9,5 @@ Once you have downloaded a release (see [[instruction at beginning of AIMA3e Wor
 * In the `Import Projects` dialog select the `Select archive file:` radio button and `Browse...` to the .zip
   release file you previously downloaded from the project's website :<br> 
   [[images/eclipse_import_archive_projects.png]] <br> 
-The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically selected (you can deselect aima-all as its not required).
+The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically selected (you can deselect `aima-all` as it is not required).
 * Hit the `Finish` button.
