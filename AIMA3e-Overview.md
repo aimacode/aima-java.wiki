@@ -8,11 +8,10 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
     * aima-all : is the master project, used by aima-java developers, for creating releases.
 * Sub-Project directory organization is based on the standard [Maven directory layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html).
 
-### Current Release: 1.8.0-Chp7-Rewrite
-1.8.0-Chp7-Rewrite : 10 Aug 2014 :<br>
-Rewrite of Chapter 7's propositional logic infrastructure and associated algorithms.
-This is based on the following sub-project releases:
-* aima-core (0.11.0) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aima-core/README.txt).
+### Current Release: 1.8.1-Chp7-Complete ==
+1.8.1-Chp7-Complete : Mar 15 2015 :<br>
+Complete the algorithms in Chapter 7, improving runtime performance and fixing defects.
+* aima-core (0.11.1) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aima-core/README.txt).
 * aima-gui (1.0.9) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aima-gui/README.txt).
 * aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/ctjoreilly/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
@@ -61,6 +60,13 @@ The following people sent in excellent comments and bug reports. Thank you!!!!<b
 * Phil Snowberger, Artificial Intelligence and Robotics Laboratory, University of Notre Dame<br>
 
 ### Change History (updated in reverse chronological order)
+1.8.0-Chp7-Rewrite : 10 Aug 2014 :<br>
+Rewrite of Chapter 7's propositional logic infrastructure and associated algorithms.
+This is based on the following sub-project releases:
+  * aima-core (0.11.0).
+  * aima-gui (1.0.9).
+  * aimax-osm (2.0.3).
+
 1.7.0-Chp4-Complete : 09 Oct 2012 :<br>
 Addition of And-Or-Search-Graph algorithm from chapter 4 and a Nondeterministic Vacuum Environment to the Vacuum GUI. Also, the Genetic Algorithm was reimplemented in order to make it easier to use/extend.
 This is based on the following sub-project releases:
