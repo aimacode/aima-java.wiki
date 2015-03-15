@@ -11,5 +11,3 @@ Once you have downloaded a release (see [[instruction at beginning of AIMA3e Wor
   [[images/eclipse_import_archive_projects.png]] <br> 
 The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically selected (you can deselect aima-all as its not required).
 * Hit the `Finish` button.
-
-[[images/eclipse_import_archive_existing.png]]
