@@ -1,7 +1,7 @@
 Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and Ravi(magesmail@yahoo.com).
 
 ### Project Organization
-* This project is now organized into 4 sub-projects:
+* This project is organized into 4 sub-projects:
     * aima-core : contains all the implemented algorithms described in AIMA3e.
     * aima-gui : contains the GUI and command line demo applications. This project is dependent on aima-core.
     * aimax-osm : contains the Open Street Map (OSM) library and applications. This project is dependent on aima-core and aima-gui.
