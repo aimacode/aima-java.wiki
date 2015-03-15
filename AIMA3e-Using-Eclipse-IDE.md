@@ -14,6 +14,7 @@ Once you have downloaded a release (see [[instruction at beginning of AIMA3e Wor
 * Hit the `Finish` button.
 
 ### Using the GitHub repository directly
+_Note:_ You will require a GitHub account for these steps to work correctly.
 * Select the menu item `File->Import...`
 * In the Import `Select` dialog, 
   select `Git->Projects from Git`:<br>
