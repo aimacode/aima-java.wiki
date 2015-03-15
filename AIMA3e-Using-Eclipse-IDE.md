@@ -11,7 +11,7 @@ Once you have downloaded a release (see [[instruction at beginning of AIMA3e Wor
   [[images/eclipse_import_archive_projects.png]] <br> 
   The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically selected (
   you can deselect `aima-all` as it is not required).
-* Hit the `Finish` button.
+* Hit the `Finish` button. You should now be able to work with the AIMA3e projects in Eclipse.
 
 ### Using the GitHub repository directly
 _Note:_ You will require a GitHub account for these steps to work correctly.
@@ -41,4 +41,4 @@ _Note:_ You will require a GitHub account for these steps to work correctly.
   [[images/eigp_7_import_projects.png]] <br>
   The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically 
   selected (you can deselect `aima-all` as it is not required).
-* Hit the `Finish` button.
+* Hit the `Finish` button. You should now be able to work with the AIMA3e projects in Eclipse.
