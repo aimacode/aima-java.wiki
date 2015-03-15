@@ -1,2 +1,6 @@
 ### [IntelliJ IDEA](https://www.jetbrains.com/idea/)
-TODO
+_Note:_ You will require a GitHub account for these steps to work correctly.
+* Select the menu item `VCS->Checkout from Version Control->GitHub`
+* In the `Clone Repsitory` dialog enter the `Git Repository UTRL:` https://github.com/ctjoreilly/aima-java.git :<br>
+  [[images/ighi_1_clone_respository]] <br>
+* Hit the `Clone` button.
