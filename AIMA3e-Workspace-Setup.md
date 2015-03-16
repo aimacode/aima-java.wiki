@@ -1,7 +1,7 @@
 ### Setting up your AIMA3e Workspace.
 
-The [latest release](https://github.com/ctjoreilly/aima-java/releases/latest) can be downloaded as a single compressed .zip file, from the project's releases page. 
-You can also download the bleeding edge source from the [project's main page](https://github.com/ctjoreilly/aima-java) by clicking the `Download Zip` button towards the bottom right of the page.
+The [latest release](https://github.com/aima-java/aima-java/releases/latest) can be downloaded as a single compressed .zip file, from the project's releases page. 
+You can also download the bleeding edge source from the [project's main page](https://github.com/aima-java/aima-java) by clicking the `Download Zip` button towards the bottom right of the page.
 
 Alternatively you can check out from the project's GitHub repository directly. See the following for useful instructions:
   * https://help.github.com/articles/set-up-git/
