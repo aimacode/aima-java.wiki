@@ -23,7 +23,7 @@ _Note:_ You will require a GitHub account for these steps to work correctly.
 * In the `Select Repository Source` dialog select `Clone URI`:<br>
   [[images/eigp_2_select_respository_source.png]] <br>
 * Hit the `Next >` button.
-* In the `Source Git Repository` dialog enter the URI `https://github.com/aima-java/aima-java.git` 
+* In the `Source Git Repository` dialog enter the URI `https://github.com/aimacode/aima-java.git` 
   for the project and your own GitHub `User:` name and `Password:`:<br>
   [[images/eigp_3_source_git_repository.png]] <br>
 * Hit the `Next >` button.
