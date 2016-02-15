@@ -11,9 +11,9 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
 ### Current Release: 1.8.1-Chp7-Complete
 1.8.1-Chp7-Complete : Mar 15 2015 :<br>
 Complete the algorithms in Chapter 7, improving runtime performance and fixing defects.
-* aima-core (0.11.1) : see - [README.txt for details](https://github.com/aima-java/aima-java/blob/AIMA3e/aima-core/README.txt).
-* aima-gui (1.0.9) : see - [README.txt for details](https://github.com/aima-java/aima-java/blob/AIMA3e/aima-gui/README.txt).
-* aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/aima-java/aima-java/blob/AIMA3e/aimax-osm/README.txt).
+* aima-core (0.11.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
+* aima-gui (1.0.9) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
+* aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
 
 ### Help
