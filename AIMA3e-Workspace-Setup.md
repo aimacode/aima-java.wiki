@@ -25,7 +25,7 @@ how the core algorithms can be used to create Navigation Applications using map 
 The following instructions detail how to work with the provided projects:
 * [[Using Eclipse IDE|AIMA3e Using Eclipse IDE]].
 * [[Using IntelliJ IDEA|AIMA3e Using IntelliJ IDEA]].
-* [[Using NetBeans IDE|AIMA3e Using NetBeans IDEA]].
+* [[Using NetBeans IDE|AIMA3e Using NetBeans IDE]].
 * [[Using Ant|AIMA3e Using Ant]] from the command line.
 
 Once you have everything setup correctly, example programs can be found in:<br>
