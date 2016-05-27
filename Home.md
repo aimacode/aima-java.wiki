@@ -1,5 +1,15 @@
 # Welcome to the aima-java wiki!
 
+* [[Contributing|AIMAJava Contributing]]
+
+### AIMA4e
+* [[Overview|AIMA4e Overview]]
+* [[Setting up your Workspace|AIMA4e Workspace Setup]]
+    * [[Using the Eclise IDE|AIMA4e Using Eclipse IDE]]
+    * [[Using the IntelliJ IDEA|AIMA4e Using IntelliJ IDEA]]
+    * [[Using the NetBeans IDE|AIMA4e Using NetBeans IDE]]
+    * [[Using Gradle from the command line|AIMA4e Using Gradle]]
+
 ### AIMA3e
 * [[Overview|AIMA3e Overview]]
 * [[Setting up your Workspace|AIMA3e Workspace Setup]]
