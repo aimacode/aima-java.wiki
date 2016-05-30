@@ -1,6 +1,6 @@
 ### Project Organization
 __AIMA4e__ is organized into 3 modules:  
-* __core__: TODOD
+* __core__: TODO
 * __extra__: TODO
 * __gui__: TODO
 
