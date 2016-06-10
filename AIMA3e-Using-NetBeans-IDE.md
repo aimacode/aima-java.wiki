@@ -4,7 +4,7 @@ Once you have downloaded a release (see [[instruction at beginning of AIMA3e Wor
 * Select the menu item `File->Import Project->From Zip...`
 * In the `Import Project(s) from Zip` dialog, select the AIMA3e zip you downloaded using the `Browse...` button.
 * Hit the `Import` button.
-* The will automatically import the `aima-core` project.
+* This will automatically import the `aima-core` project.
 * TODO - how to import the `aima-gui` and `aimax-osm` projects.
 
 ### Using the GitHub repository directly
