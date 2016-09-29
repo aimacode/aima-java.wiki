@@ -18,7 +18,7 @@ Once you've setup your workspace, the directory structure should be organized in
 _Note:_ There is also an `aima-all` project but you may ignore this as it is intended to only be used by the project's developers for creating releases.
 
 The `aima-core` project is the baseline project that contains all the current implementations for the algorithms described in AIMA3e. 
-It only depends on having a <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Java Development Kit(JDK)</a> 1.7 or higher installed locally, if you want to edit/compile the provided Java files. For testing, the `aima-core` project is also dependent on <a href="http://www.junit.org/">JUnit</a> 
+It only depends on having a <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Java Development Kit(JDK)</a> 1.8 or higher installed locally, if you want to edit/compile the provided Java files. For testing, the `aima-core` project is also dependent on <a href="http://www.junit.org/">JUnit</a> 
 for running its test suite (the required library .jar files are included in the project's /lib directory). The `aima-gui` project depends on `aima-core` and contains example GUI and command line demonstrations of the algorithms defined in `aima-core`. The `aimax-osm` project is an extension project that demonstrates 
 how the core algorithms can be used to create Navigation Applications using map data provided by the <a href="http://www.openstreetmap.org/">Open Street Maps</a> project.
 
