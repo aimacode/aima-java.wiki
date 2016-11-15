@@ -1,8 +1,8 @@
 # About the design of the search framework
 
-The following UML class diagram gives an overview about the most important classes and interfaces of of the AIMA3e search implementation.
+The following UML class diagram gives an overview about the most important classes and interfaces of of the AIMA3e search implementation:
 
-![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/ClassDiagram-SearchFramework.png)
+![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/SearchFramework-CD.png)
 
 Common interfaces are defined by `SearchForActions` and `SearchForStates`.
 Most of the concrete algorithms implement both of them. Many search algorithms are basically
@@ -24,7 +24,12 @@ the bridge pattern is used here. Different abstractions of search (so called
 search strategies) are provided as specializations of `PrioritySearch`. They
 delegate the work of controlling the actual search to some `QueueSearch` implementation.
 The most important concrete implementations are `TreeSearch`, `GraphSearch`, and
-`BidirectionalSearch`.
+`BidirectionalSearch`. The following sequence diagram shows that the only special
+responsibility of `UniformCostSearch` is to create a comparator, which orders nodes with respect to their path costs. The `findActions` implementation is the same for all `PrioritySearch` algorithms.
+It creates a queue, delegated the seach to some `QueueSearch` implementation and translates the resulting node into
+a sequence of actions.
+
+![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/UniformCostSearch-SD.png)
 
 Here, all search strategies explore the search space by expanding nodes. A
 central `NodeExpander` class is used for
