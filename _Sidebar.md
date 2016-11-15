@@ -15,3 +15,4 @@
     * [[Using the IntelliJ IDEA|AIMA3e Using IntelliJ IDEA]]
     * [[Using the NetBeans IDE|AIMA3e Using NetBeans IDE]]
     * [[Using Ant from the command line|AIMA3e Using Ant]]
+* [[About the design of search framework|AIMA3e Search Framework]]
