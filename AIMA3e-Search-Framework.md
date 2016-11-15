@@ -23,7 +23,7 @@ To support arbitrary combinations of different strategies for (A) and (B),
 the bridge pattern is used here. Different abstractions of search (so called
 search strategies) are provided as specializations of `PrioritySearch`. They
 delegate the work of controlling the actual search to some `QueueSearch` implementation.
-`QueueSearch` relies on a template method design pattern. The template method
+Abstract class `QueueSearch` relies on the template method design pattern. The template method
 `findNode` is shared by most subclasses. It calls primitive operations for accessing
 the frontier. Those primitive operations are provided by the concrete `QueueSearch` implementations,
 especially by `TreeSearch`, `GraphSearch`, and `BidirectionalSearch`. 
