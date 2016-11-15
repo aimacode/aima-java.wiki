@@ -23,16 +23,21 @@ To support arbitrary combinations of different strategies for (A) and (B),
 the bridge pattern is used here. Different abstractions of search (so called
 search strategies) are provided as specializations of `PrioritySearch`. They
 delegate the work of controlling the actual search to some `QueueSearch` implementation.
-The most important concrete implementations are `TreeSearch`, `GraphSearch`, and
-`BidirectionalSearch`. The following sequence diagram shows that the only special
-responsibility of `UniformCostSearch` is to create a comparator, which orders nodes with respect to their path costs. The `findActions` implementation is the same for all `PrioritySearch` algorithms.
-It creates a queue, delegated the seach to some `QueueSearch` implementation and translates the resulting node into
-a sequence of actions.
+`QueueSearch` relies on a template method design pattern. The template method
+`findNode` is shared by most subclasses. It calls primitive operations for accessing
+the frontier. Those primitive operations are provided by the concrete `QueueSearch` implementations,
+especially by `TreeSearch`, `GraphSearch`, and `BidirectionalSearch`. 
+
+The following sequence diagram shows that the only special responsibility of `UniformCostSearch`
+is to create a comparator, which orders nodes with respect to their path costs. The `findActions`
+implementation is the same for all `PrioritySearch` algorithms. It creates a queue, delegated the
+seach to some `QueueSearch` implementation and translates the resulting node into a sequence of
+actions.
 
 ![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/UniformCostSearch-SD.png)
 
-Here, all search strategies explore the search space by expanding nodes. A
-central `NodeExpander` class is used for
+In this framework, all search strategies explore the search space by expanding
+nodes. A central `NodeExpander` class is used for
 his purpose. The default implementation should work for most purposes, but
 it is possible to equip search algorithms with specialized versions (e.g.
 which modify path cost computation - extra costs for move direction changes).
