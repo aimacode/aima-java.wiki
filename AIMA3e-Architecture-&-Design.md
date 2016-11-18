@@ -33,7 +33,7 @@ The sub-projects use [Maven directory layout](http://maven.apache.org/guides/int
 ## Logical view
 ### Sub-projects
 
-The three main sub-projects are organized as layered architecture. There are no dependencies from bottom to top:
+The three main sub-projects are organized as layered architecture. There are no dependencies from top to bottom:
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
 
@@ -52,7 +52,11 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * `IntegratedAppPaneBuilder`: Register command line demos and demo applications and let the builder create a common
 menu-based starter for all those demos.
 
-   * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on an abstract level and let the builder do the rest (create panes and controls, arrange the elements, ...).
+   * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
+
+* _Visitor_
+   * `OsmMap` method visitEntries: Give a wide range of processors access to the different map entries, e.g.
+map renderers and export modules.
 
 ## Understanding the design
 
