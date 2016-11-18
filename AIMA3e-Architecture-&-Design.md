@@ -55,7 +55,7 @@ menu-based starter for all those demos.
    * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
 * _Visitor_
-   * `OsmMap` method visitEntries: Give a wide range of processors access to the different map entries, e.g.
+   * `OsmMap` method visitEntities: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
 
 ## Understanding the design
