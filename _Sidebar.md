@@ -16,4 +16,5 @@
     * [[Using the NetBeans IDE|AIMA3e Using NetBeans IDE]]
     * [[Using Ant from the command line|AIMA3e Using Ant]]
 * [[Comments on architecture & design|AIMA3e Architecture & Design]]
+    * [[About the design of the agent framework|AIMA3e Agent Framework]]
     * [[About the design of the search framework|AIMA3e Search Framework]]
