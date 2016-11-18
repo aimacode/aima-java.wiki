@@ -46,10 +46,13 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * In `QueueSearch`, method findNode: Describe common queue-based search execution steps independent from details of different cycle-avoidance strategies.
 
 * _Bridge_
-   * In search: Separate node priorization from controlling search execution. 
+   * In `PrioritySearch`: Separate node priorization from controlling search execution. 
 
 * _Builder_
-   * `IntegratedAppPaneBuilder`: Define logical elements for your application on an abstract level and let the builder do the rest (create panes and controls, arrange the elements, ...).
+   * `IntegratedAppPaneBuilder`: Register command line demos and demo applications and let the builder create a common
+menu-based starter for all those demos.
+
+   * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on an abstract level and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
 ## Understanding the design
 
