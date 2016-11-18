@@ -2,7 +2,7 @@
 
 The following UML class diagram gives an overview about the most important classes and interfaces of of the AIMA3e search implementation:
 
-![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/SearchFramework-CD.png)
+![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/SearchFramework-CD.png)
 
 Common interfaces are defined by `SearchForActions` and `SearchForStates`.
 Most of the concrete algorithms implement both of them. Many search algorithms are basically
@@ -34,7 +34,7 @@ implementation is the same for all `PrioritySearch` algorithms. It creates a que
 seach to some `QueueSearch` implementation and translates the resulting node into a sequence of
 actions.
 
-![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/uml/UniformCostSearch-SD.png)
+![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/UniformCostSearch-SD.png)
 
 In this framework, all search strategies explore the search space by expanding
 nodes. A central `NodeExpander` class is used for
