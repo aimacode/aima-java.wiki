@@ -17,6 +17,7 @@ The three main sub-projects are organized as layered architecture. There are no 
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
 
+For comments on the agent framework design, see  [[About the design of the agent framework|AIMA3e Agent Framework]].
 For comments on the search framework design, see [[About the design of the search framework|AIMA3e Search Framework]].
 
 
