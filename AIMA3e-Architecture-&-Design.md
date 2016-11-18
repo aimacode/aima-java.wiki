@@ -39,7 +39,7 @@ The three main sub-projects are organized as layered architecture. There are no 
 
 ### Design patterns
 
-To increase extendability and readability at the same time, Gang-of-Four design patterns (Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
+To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
 
 * _Template Method_
    * In `AbstractEnvironment`, method step: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
