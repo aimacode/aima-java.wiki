@@ -15,5 +15,5 @@
     * [[Using the IntelliJ IDEA|AIMA3e Using IntelliJ IDEA]]
     * [[Using the NetBeans IDE|AIMA3e Using NetBeans IDE]]
     * [[Using Ant from the command line|AIMA3e Using Ant]]
-* [[Comments on Architecture & Design|AIMA3e Architecture & Design]]
+* [[Comments on architecture & design|AIMA3e Architecture & Design]]
     * [[About the design of the search framework|AIMA3e Search Framework]]
