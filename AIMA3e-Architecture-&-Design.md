@@ -31,17 +31,36 @@ The sub-projects use [Maven directory layout](http://maven.apache.org/guides/int
 
 
 ## Logical view
+### Sub-projects
 
 The three main sub-projects are organized as layered architecture. There are no dependencies from bottom to top:
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
 
+### Design patterns
+
+To increase extendability and readability at the same time, Gang-of-Four design patterns (Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
+
+* _Template Method_
+   * In `AbstractEnvironment`, method step: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
+   * In `QueueSearch`, method findNode: Describe common queue-based search execution steps independent from details of different cycle-avoidance strategies.
+
+* _Bridge_
+   * In search: Separate node priorization from controlling search execution. 
+
+* _Builder_
+   * `IntegratedAppPaneBuilder`: Define logical elements for your application on an abstract level and let the builder do the rest (create panes and controls, arrange the elements, ...).
+
+## Understanding the design
+
+### General comment
+
 As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid
 approach of studying code and code documentation (especially on package level) together with watching execution
-step by step by means of a debugger might have more chances of success. Command line demos and unit tests are good starting points. Breakpoints help to reach interesting execution phases. 
+step by step by means of a debugger might have more chances of success. Command line demos and unit tests are good starting points. Breakpoints help to reach interesting execution phases quickly. 
 
-To increase extendability and readability at the same time, extensive use of Gang-of-Four design patterns (
 
+### Comments on design decision for special parts of the software
 
 For comments on the agent framework design, see  [[About the design of the agent framework|AIMA3e Agent Framework]].
 
