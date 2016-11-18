@@ -1,6 +1,6 @@
 # About the design of the agent framework
 
-AIMA3e does not force developers to use special classes to implement agents and environments. It only requires to implement some fundamental interfaces defined in package `aima.core.agent`, e.g. `Agent` and `Environment`. For convinience some quite general implementations are provided in package `aima.core.agent.impl`, e.g. `AbstractAgent` and `AbstractEnvironment`. As can be seen from the following class diagram, responsibilities are defined as suggested in the textbook with one exception: The environment is additionally responsible for controlling the simulation. For this purpose, a step method was introduced and a general implementation added to `AbstractEnvrionment`.
+AIMA3e does not force developers to use special classes to implement agents and environments. It only requires to implement some fundamental interfaces defined in package `aima.core.agent`, e.g. `Agent` and `Environment`. For convenience some quite general implementations are provided in package `aima.core.agent.impl`, e.g. `AbstractAgent` and `AbstractEnvironment`. As can be seen from the following class diagram, responsibilities are defined as suggested in the textbook with one exception: The environment is additionally responsible for controlling the simulation. For this purpose, a step method was introduced and a general implementation added to `AbstractEnvrionment`.
 
 ![Agent framework classdiagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AgentFramework-CD.png)
 
