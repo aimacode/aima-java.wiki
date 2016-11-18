@@ -1,5 +1,24 @@
 # Comments on architecture and design
 
+## General goals
+Architecture and design decisions within AIMA3e are driven by the follwing design goals:
+
+1. Algorithms should semanically be implemented as close as possible to the textbook.
+
+2. The design should be flexible and extendable. A wide range of experiments with existing algorithms should be supported as well as experiments with own extensions / variants of existing algorithms. 
+
+3. Redundancy should be avoided where possible.
+
+4. Object-oriented design is assumed to be key for reaching goals 2 and 3.
+
+5. The implementation of the core algorithms should not depend on example applications, GUI stuff etc.
+
+6. The implementation of the core algorithms should be efficient enough to be applicable in serious application
+scenarios, not just for demonstration purposes.
+
+Goals 2 and 3 force to add architecture to the set of algorithms presented in the textbook. Common aspects of algorithms must be factored out. In an object-oriented design (goal 4) this leads to a distribution of responsibilities to different objects. This is why a one-to-one mapping from pseudo code to java code cannot be expected.
+
+
 ## Physical view
 
 AIMA3e consists of three main sub-projects and an additional helper sub-project which form the top-level directories of the project:
@@ -16,6 +35,13 @@ The sub-projects use [Maven directory layout](http://maven.apache.org/guides/int
 The three main sub-projects are organized as layered architecture. There are no dependencies from bottom to top:
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
+
+As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid
+approach of studying code and code documentation (especially on package level) together with watching execution
+step by step by means of a debugger might have more chances of success. Command line demos and unit tests are good starting points. Breakpoints help to reach interesting execution phases. 
+
+To increase extendability and readability at the same time, extensive use of Gang-of-Four design patterns (
+
 
 For comments on the agent framework design, see  [[About the design of the agent framework|AIMA3e Agent Framework]].
 
