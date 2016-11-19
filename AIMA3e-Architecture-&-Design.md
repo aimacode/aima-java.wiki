@@ -16,7 +16,7 @@ Architecture and design decisions within AIMA3e are driven by the follwing desig
 6. The implementation of the core algorithms should be efficient enough to be applicable in serious application
 scenarios, not just for demonstration purposes.
 
-Goals 2 and 3 force to add architecture to the set of algorithms presented in the textbook. Common aspects of algorithms must be factored out. In an object-oriented design (goal 4) this leads to a distribution of responsibilities to different objects. This is why a one-to-one mapping from pseudo code to java code cannot be expected.
+Goals 2 and 3 force to add architecture to the set of algorithms presented in the textbook. Common aspects of algorithms must be factored out. In an object-oriented design (Goal 4) this leads to a distribution of responsibilities to different objects. This is why a one-to-one mapping from pseudo code to java code cannot be expected.
 
 
 ## Physical view
@@ -42,8 +42,8 @@ The three main sub-projects are organized as layered architecture. There are no 
 To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
 
 * _Template Method_
-   * In `AbstractEnvironment`, method step: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
-   * In `QueueSearch`, method findNode: Describe common queue-based search execution steps independent from details of different cycle-avoidance strategies.
+   * In `AbstractEnvironment`, method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
+   * In `QueueSearch`, method `findNode`: Describe common queue-based search execution steps independent from details of different cycle-avoidance strategies.
 
 * _Bridge_
    * In `PrioritySearch`: Separate node priorization from controlling search execution. 
@@ -55,7 +55,7 @@ menu-based starter for all those demos.
    * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
 * _Visitor_
-   * `OsmMap` method visitEntities: Give a wide range of processors access to the different map entities, e.g.
+   * `OsmMap` method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
 
 ## Understanding the design
