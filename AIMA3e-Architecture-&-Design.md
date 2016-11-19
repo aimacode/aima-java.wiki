@@ -16,7 +16,7 @@ Architecture and design decisions within AIMA3e are driven by the follwing desig
 6. The implementation of the core algorithms should be efficient enough to be applicable in serious application
 scenarios, not just for demonstration purposes.
 
-Goals 2 and 3 force to add architecture to the set of algorithms presented in the textbook. Common aspects of algorithms must be factored out. In an object-oriented design (Goal 4) this leads to a distribution of responsibilities to different objects. This is why a one-to-one mapping from pseudo code to java code cannot be expected.
+Goals 2 and 3 force to add architecture to the set of algorithms presented in the textbook. Common aspects of algorithms must be factored out. In an object-oriented design (Goal 4) this leads to a distribution of responsibilities to different objects. This is why a one-to-one mapping from pseudo code to java code cannot always be expected.
 
 
 ## Physical view
