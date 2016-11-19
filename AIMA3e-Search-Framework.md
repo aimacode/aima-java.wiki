@@ -46,6 +46,7 @@ follow parent links after a goal state node was found). Defining search for
 states (e.g. in a local search strategy) based on nodes makes sense, too.
 Nodes do not necessary increase space complexity as long as parent links can
 be switched off. However, by switching on parent links, those algorithms can
-be turned into search for actions algorithms. Additionally, the common node
+be turned into search for actions algorithms (though the paths will
+seldom be optimal). Additionally, the common node
 expander interface unifies progress tracing for all search algorithms (just
 add a node listener to get notifications about expanded nodes).
