@@ -47,7 +47,7 @@ The usual Java naming conventions are applied, especially:
 
 For detailed rules on styling, see [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
-Additionally, for names of runnable classes with a static main method, special endings are used:
+Additionally, special endings are used for names of runnable classes with a static main method:
 * ...App : An application with GUI (JavaFX or Swing).
 * ...Demo : A command line demo program.
 
