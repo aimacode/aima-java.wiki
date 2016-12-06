@@ -50,12 +50,14 @@ For detailed rules on styling, see [Google Java Style Guide](https://google.gith
 Additionally, for names of runnable classes with a static main method, special endings are used:
 * ...App : An application with GUI (JavaFX or Swing).
 * ...Demo : A command line demo program.
-* ...Test : A unit test. 
-
 
 ### Design patterns
 
 To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
+
+* _Observer_
+   * In `AbstractEnvironment`, method `step`: Inform interested views about changes in the environment without becoming dependent from the concrete view implementations.
+   * In `NodeExpander` (part of every search implementation): Inform interested listeners about expand calls (e.g. for progress visualization) without becoming dependent from the concrete listener implementations.
 
 * _Template Method_
    * In `AbstractEnvironment`, method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
