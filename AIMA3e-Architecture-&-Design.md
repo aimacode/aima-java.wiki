@@ -37,6 +37,22 @@ The three main sub-projects are organized as layered architecture. There are no 
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
 
+
+### Naming conventions
+
+The usual Java naming conventions are applied, especially:
+* Package names are all lower case.
+* Class and interface names are written in UpperCamelCase.
+* Attribute, method, and variable names are written in LowerCamelCase.
+
+For detailed rules on styling, see [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
+
+Additionally, for names of runnable classes with a static main method, special endings are used:
+* ...App : An application with GUI (JavaFX or Swing).
+* ...Demo : A command line demo program.
+* ...Test : A unit test. 
+
+
 ### Design patterns
 
 To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
