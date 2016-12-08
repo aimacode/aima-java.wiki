@@ -43,7 +43,7 @@ The three main sub-projects are organized as layered architecture. There are no 
 The usual Java naming conventions are applied, especially:
 * Package names are all lower case.
 * Class and interface names are written in UpperCamelCase.
-* Attribute, method, and variable names are written in LowerCamelCase.
+* Attribute, method, and variable names are written in lowerCamelCase.
 
 For detailed rules on styling, see [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
