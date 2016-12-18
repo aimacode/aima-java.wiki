@@ -8,12 +8,12 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
     * aima-all : is the master project, used by aima-java developers, for creating releases.
 * Sub-Project directory organization is based on the standard [Maven directory layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html).
 
-### Current Release: 1.9.0-Search-and-JavaFX
-1.9.0-Search-and-JavaFX : Dec 18 2016 :<br>
-Search API Improvements, JavaFX added, and Chapters 22, 23, and 25 implemented.
-* aima-core (0.12.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
-* aima-gui (1.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
-* aimax-osm (2.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
+### Current Release: 1.9.1-Search-and-JavaFX
+1.9.1-Search-and-JavaFX : Dec 18 2016 :<br>
+Fixed jars to launch appropriate JavaFX integrated apps.
+* aima-core (3.0.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
+* aima-gui (1.1.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
+* aimax-osm (2.1.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
 
 ### Help
@@ -60,6 +60,13 @@ The following people sent in excellent comments and bug reports. Thank you!!!!<b
 * Phil Snowberger, Artificial Intelligence and Robotics Laboratory, University of Notre Dame<br>
 
 ### Change History (updated in reverse chronological order)
+1.9.0-Search-and-JavaFX : Dec 18 2016 :<br>
+Search API Improvements, JavaFX added, and Chapters 22, 23, and 25 implemented.
+* aima-core (0.12.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
+* aima-gui (1.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
+* aimax-osm (2.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
+    * Note: This project is under a different License.
+
 1.8.1-Chp7-Complete : Mar 15 2015 :<br>
 Complete the algorithms in Chapter 7, improving runtime performance and fixing defects.
 * aima-core (0.11.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
