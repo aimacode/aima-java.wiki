@@ -10,7 +10,7 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
 
 ### Current Release: 1.9.0-Search-and-JavaFX
 1.9.0-Search-and-JavaFX : Dec 18 2016 :<br>
-Search API Improvements, JavaFX added, and Chapters 23, 23, and 25 implemented.
+Search API Improvements, JavaFX added, and Chapters 22, 23, and 25 implemented.
 * aima-core (0.12.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
 * aima-gui (1.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
 * aimax-osm (2.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
