@@ -40,7 +40,7 @@ In this framework, all search strategies explore the search space by expanding
 nodes. A central `NodeExpander` class is used for
 his purpose. The default implementation should work for most purposes, but
 it is possible to equip search algorithms with specialized versions (e.g.
-which modify path cost computation - extra costs for move direction changes).
+which modify path cost computation - extra costs for moving direction changes).
 The node structure is needed when searching for sequences of actions (just
 follow parent links after a goal state node was found). Defining search for
 states (e.g. in a local search strategy) based on nodes makes sense, too.
