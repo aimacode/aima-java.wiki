@@ -29,7 +29,7 @@ the frontier. Those primitive operations are provided by the concrete `QueueSear
 especially by `TreeSearch`, `GraphSearch`, and `BidirectionalSearch`. 
 
 The following sequence diagram shows that the only special responsibility of `UniformCostSearch`
-is to create a comparator, which orders nodes with respect to their path costs. The `findActions`
+is to create a comparator, which sorts nodes with respect to their path costs. The `findActions`
 implementation is the same for all `PrioritySearch` algorithms. It creates a queue, delegated the
 seach to some `QueueSearch` implementation and translates the resulting node into a sequence of
 actions.
