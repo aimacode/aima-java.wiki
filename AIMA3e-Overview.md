@@ -11,7 +11,7 @@ Notes By Ciaran (ctjoreilly@gmail.com), Ruediger (Ruediger.Lunde@gmail.com) and 
 ### Current Release: 1.9.1-Search-and-JavaFX
 1.9.1-Search-and-JavaFX : Dec 18 2016 :<br>
 Fixed jars to launch appropriate JavaFX integrated apps.
-* aima-core (3.0.0) : see - [README.md] for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.md).
+* aima-core (3.0.0) : see - [README.md for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.md).
 * aima-gui (1.1.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
 * aimax-osm (2.1.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
     * Note: This project is under a different License.
