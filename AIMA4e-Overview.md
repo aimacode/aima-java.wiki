@@ -10,7 +10,7 @@ __AIMA4e__ is organized into 4 modules:
     * No dependencies on third party libraries in this module.
 * __extra__: While the __core__ module provides `basic` implementations of the algorithms, the __extra__ module is intended to allow for alternative implementations to demonstrate or try out ideas. For example, a more efficient or production ready version of an algorithm that diverges from the pseudo\-code description in the book. Dependencies on third party libraries are allowed in this module (e.g. [ANTLR](http://www.antlr.org/) is used to support parsing of logic expressions). 
 * __gui__: Contains [JavaFX](http://docs.oracle.com/javase/8/javase-clienttechnologies.htm) based graphical user interfaces intended to provide visualizations of algorithms implemented in the __core__ and __extra__ modules.
-* __test__: As the __core__ and __extra__ modules may provide alternatives implementations of the same underlying algorithm all tests are to be written up in this module (see [JUnit](http://junit.org)). Each implemented algorithm should at a minimum have a corresponding set of unit tests written for it.
+* __test__: As the __core__ and __extra__ modules may provide alternative implementations of the same underlying algorithm all tests are to be written in this module (see [JUnit](http://junit.org)). Each implemented algorithm should at a minimum have a corresponding set of unit tests written for it.
 
 One of the goals of the AIMA4e branch is to provide implementations that improve upon those in the AIMA3e branch in some way. A few examples of this are:
 * Implementations that are easier to understand/follow.
