@@ -12,7 +12,7 @@ __AIMA4e__ is organized into 4 modules:
 * __gui__: Contains [JavaFX](http://docs.oracle.com/javase/8/javase-clienttechnologies.htm) based graphical user interfaces intended to provide visualizations of algorithms implemented in the __core__ and __extra__ modules.
 * __test__: As the __core__ and __extra__ modules may provide alternatives implementations of the same underlying algorithm all tests are to be written up in this module (see [JUnit](http://junit.org)). Each implemented algorithm should at a minimum have a corresponding set of unit tests written for it.
 
-One of the main goals of the AIMA4e branch is to provide implementations that improve upon those in the AIMA4e branch in some way. A few examples of this are:
+One of the goals of the AIMA4e branch is to provide implementations that improve upon those in the AIMA3e branch in some way. A few examples of this are:
 * Implementations that are easier to understand/follow.
 * Provide comprehensive support for generics in the search APIs.
 * More robust implementations of the logic based inference algorithms (i.e can be used to solve more than just trivial problems).
