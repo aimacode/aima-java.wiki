@@ -10,9 +10,9 @@
     * Do not re-format files that you modify as part of a submission as this makes it difficult to review the changes that were made.
     * Try to keep your pull requests self contained and focused on a single task.
     * Submissions to the AIMA4e branch that are simply copies from the AIMA3e branch with minor re-factoring (e.g. package name changed) will not be accepted.
-      
-## AIMA4e Branch
-This is a complete rewrite of the algorithms from the AIMA3e branch and will be updated to reflect any changes in the yet to be published 4th edition of the book.
 
 ## AIMA3e Branch (current default)
 Even though our primary focus is currently on the AIMA4e branch, we would still like to complete the set of algorithms on the AIMA3e branch. Any additions should work with JDK-8+ and will more than likely become the basis of the corresponding implementation on the AIMA4e branch.
+
+## AIMA4e Branch
+This is a complete rewrite of the algorithms from the AIMA3e branch and will be updated to reflect any changes in the yet to be published 4th edition of the book.
