@@ -9,6 +9,7 @@
     * Please follow the pre-existing coding style as best as possible (for simplicity this is based on Eclipse's default formatting rules).
     * Do not re-format files that you modify as part of a submission as this makes it difficult to review the changes that were made.
     * Try to keep your pull requests self contained and focused on a single task.
+    * [Squash or Rebase](https://help.github.com/articles/about-pull-request-merges/) your pull requests before submitting for review. In general, we like to be able to apply a pull request as a patch, and those with multiple commits that have not been squashed or rebased usually cannot be applied as a patch.
     * Submissions to the AIMA4e branch that are simply copies from the AIMA3e branch with minor re-factoring (e.g. package name changed) will not be accepted.
 
 ## AIMA3e Branch (current default)
