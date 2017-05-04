@@ -33,7 +33,7 @@ The sub-projects use [Maven directory layout](http://maven.apache.org/guides/int
 ## Logical view
 ### Sub-projects
 
-The three main sub-projects are organized as layered architecture. There are no dependencies from top to bottom:
+The three main sub-projects are organized as layered architecture. There are no dependencies from bottom to top:
 
 ![AIMA3e sub-projects](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AIMA-Subprojects-PD.png)
 
