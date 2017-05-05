@@ -92,5 +92,6 @@ For comments on the agent framework design, see  [[About the design of the agent
 
 For comments on the search framework design, see [[About the design of the search framework|AIMA3e Search Framework]].
 
+For comments on the GUI FX framework design, see [[About the design of the GUI FX framework|AIMA3e GUI FX Framework]].
 
 
