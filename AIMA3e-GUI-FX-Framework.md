@@ -16,7 +16,7 @@ The following UML diagram provides an overview about important classes and metho
 
 ![GUI FX Framework Class Diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/GuiFxFramework-CD.png)
 
-The abstract class `IntegrableApplication` provides a base class for all demo applications. Its `start`-method is in fact a template method and can be used as starter for all subclasses. Every concrete demo application class needs to provide a title, the content of its root pane, and methods for initialization and cleanup. This unified structure makes integration easy.
+The abstract class `IntegrableApplication` provides a base class for all demo applications. Its `start`-method is in fact a template method and can be used as starter for all subclasses. Every concrete demo application class needs to provide a title, a root pane with content, and methods for initialization and cleanup. This unified structure makes integration easy.
 
 An integrated application can be created with a very limited number of lines of code by means of a builder. The `IntegratedAppBuilder` class creates all the graphical menu Elements and the navigation logic. It just needs to know the classes of the applications to be integrated. See class `aima.gui.fx.applications.InegratedAimaFxApp` for an example.
 
