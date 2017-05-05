@@ -22,4 +22,6 @@ An integrated application can be created with a very limited number of lines of 
 
 In fact, the framework relies strongly on the GoF builder pattern. Instead of defining layouts by means of XML files explicitly, here, builders create large parts of the layout based on an abstract specification of the content to be shown. To demonstrate, how algorithms do their work, it is often useful to slow down execution and show intermediate results during execution. It is also often useful, to compare example runs with different parameter settings. The `SimulationPaneBuilder` is specialized on this kind of applications. After being provided with parameter information, simulation and initialization methods, and with a pane for state visualization, the builder constructs the complete layout of the application including toolbar and status bar and also the application logic. As usual in JavaFX, application logic is placed in so called controller classes which are here marked with class name ending `Ctrl`.
 
+The following sequence diagram shows how the `CspNQueensApp` creates its root pane by means of a builder.
+
 ![CspNQueensApp Sequence Diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/CspNQueensApp-createRootPane-SD.png)
