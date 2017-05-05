@@ -86,12 +86,11 @@ approach of studying code and code documentation (especially on package level) t
 step by step by means of a debugger might have more chances of success. Command line demos and unit tests are good starting points. Breakpoints help to reach interesting execution phases quickly. 
 
 
-### Comments on design decision for special parts of the software
+### Comments on design decisions for special parts of the software
 
-For comments on the agent framework design, see  [[About the design of the agent framework|AIMA3e Agent Framework]].
-
-For comments on the search framework design, see [[About the design of the search framework|AIMA3e Search Framework]].
-
-For comments on the GUI FX framework design, see [[About the design of the GUI FX framework|AIMA3e GUI FX Framework]].
+More detailed design documentation can be found at the following pages: 
+* [[About the design of the agent framework|AIMA3e Agent Framework]]
+* [[About the design of the search framework|AIMA3e Search Framework]]
+* [[About the design of the GUI FX framework|AIMA3e GUI FX Framework]]
 
 
