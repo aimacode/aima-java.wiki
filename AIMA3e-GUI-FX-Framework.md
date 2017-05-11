@@ -6,7 +6,7 @@ The framework provides demonstration applications for algorithms from the core p
 
 ![CspNQueensApp Demo Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/CspNQueensApp.png)
 
-The second example shows a frame integrating several applications and providing a menu to choose one of them. The currently selected application can be seen in the main pane. It is a map application which demonstrates how different search algorithms explore the state space when solving a routing problem.
+The second example shows a window which integrates several applications and provides a menu to choose one of them. The currently selected application can be seen in the main pane. It is a map application which demonstrates how different search algorithms explore the state space when solving a routing problem.
 
 ![IntegratedAimaOsmFxApp.png
  Integrated Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/IntegratedAimaOsmFxApp.png
