@@ -4,7 +4,7 @@ The GUI FX framework is part of the _aima-gui_ sub-project and consists of the p
 
 The framework provides demonstration applications for algorithms from the core project based on the JavaFX platform and supports the development of this kind of applications. Demo applications can be started as stand-alone applications and also within an integrated application. The first example shows an application which demonstrates how different CSP algorithms solve the N-Queens problem. It was started as stand-alone application.
 
-![CspNQueensApp Demo Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/CspNQueensApp.png)
+![NQueensCspApp Demo Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/NQueensCspApp.png)
 
 The second example shows a window which integrates several applications and provides a menu to choose one of them. The currently selected application can be seen in the main pane. It is a map application which demonstrates how different search algorithms explore the state space when solving a routing problem.
 
@@ -24,4 +24,4 @@ In fact, the framework strongly relies on the GoF builder pattern. Instead of de
 
 The following sequence diagram shows how the `CspNQueensApp` creates its root pane by means of a builder.
 
-![CspNQueensApp Sequence Diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/CspNQueensApp-createRootPane-SD.png)
+![NQueensCspApp Sequence Diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/NQueensCspApp-createRootPane-SD.png)
