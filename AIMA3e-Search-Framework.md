@@ -21,7 +21,7 @@ stuck in loops.
 
 To support arbitrary combinations of different strategies for (A) and (B),
 the bridge pattern is used here. Different abstractions of search (so called
-search strategies) are provided as specializations of `PrioritySearch`. They
+search strategies) are provided as specializations of `QueueBasedSearch`. They
 delegate the work of controlling the actual search to some `QueueSearch` implementation.
 Abstract class `QueueSearch` relies on the template method design pattern. The template method
 `findNode` is shared by most subclasses. It calls primitive operations for accessing
@@ -29,10 +29,10 @@ the frontier. Those primitive operations are provided by the concrete `QueueSear
 especially by `TreeSearch`, `GraphSearch`, and `BidirectionalSearch`. 
 
 The following sequence diagram shows that the only special responsibility of `UniformCostSearch`
-is to create a comparator, which sorts nodes with respect to their path costs. The `findActions`
-implementation is the same for all `PrioritySearch` algorithms. It creates a queue, delegated the
-seach to some `QueueSearch` implementation and translates the resulting node into a sequence of
-actions.
+is to create a priority queue with a comparator, which sorts nodes with respect to their path costs.
+The `findActions` implementation is the same for all `QueueBasedSearch` algorithms. It clears the queue,
+delegated the seach to some `QueueSearch` implementation and translates the resulting node into a
+sequence of actions.
 
 ![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/UniformCostSearch-SD.png)
 
