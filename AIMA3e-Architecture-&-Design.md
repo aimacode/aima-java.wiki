@@ -65,7 +65,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * In `IterativeDeepeningAlphaBetaSearch`, method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
    * In `AbstractBacktrackingSolver`, method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 * _Bridge_
-   * In `PrioritySearch`: Separate node priorization from controlling search execution. 
+   * In `QueueBasedSearch`: Separate node priorization from controlling search execution. 
 
 * _Builder_
    * `IntegratedAppBuilder`: Register command line demos and FX demo applications and let the builder create a common
