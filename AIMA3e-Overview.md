@@ -62,17 +62,15 @@ The following people sent in excellent comments and bug reports. Thank you!!!!<b
 ### Change History (updated in reverse chronological order)
 1.9.0-Search-and-JavaFX : Dec 18 2016 :<br>
 Search API Improvements, JavaFX added, and Chapters 22, 23, and 25 implemented.
-* aima-core (0.12.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
-* aima-gui (1.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
-* aimax-osm (2.1.0) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
-    * Note: This project is under a different License.
+* aima-core (0.12.0).
+* aima-gui (1.1.0).
+* aimax-osm (2.1.0).
 
 1.8.1-Chp7-Complete : Mar 15 2015 :<br>
 Complete the algorithms in Chapter 7, improving runtime performance and fixing defects.
-* aima-core (0.11.1) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/README.txt).
-* aima-gui (1.0.9) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/README.txt).
-* aimax-osm (2.0.3) : see - [README.txt for details](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/README.txt).
-    * Note: This project is under a different License.
+* aima-core (0.11.1).
+* aima-gui (1.0.9).
+* aimax-osm (2.0.3).
 
 1.8.0-Chp7-Rewrite : 10 Aug 2014 :<br>
 Rewrite of Chapter 7's propositional logic infrastructure and associated algorithms.
