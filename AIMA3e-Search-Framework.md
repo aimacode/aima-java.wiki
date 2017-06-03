@@ -42,8 +42,9 @@ nodes. A central `NodeExpander` class is used for
 his purpose. The default implementation should work for most purposes, but
 it is possible to equip search algorithms with specialized versions (e.g.
 which modify path cost computation - extra costs for moving direction changes).
-The node structure is needed when searching for sequences of actions (just
-follow parent links after a goal state node was found). Defining search for
+The node structure is needed when searching for sequences of actions. The reverse
+sequence is obtained by following parent links to the root after a goal state
+node was found. Defining search for
 states (e.g. in a local search strategy) based on nodes makes sense, too.
 Nodes do not necessary increase space complexity as long as parent links can
 be switched off. However, by switching on parent links, those algorithms can
