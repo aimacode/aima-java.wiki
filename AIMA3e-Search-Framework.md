@@ -4,7 +4,8 @@ The following UML class diagram gives an overview about the most important class
 
 ![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/SearchFramework-CD.png)
 
-Common interfaces are defined by `SearchForActions` and `SearchForStates`.
+All classes and interfaces are generic. They use type parameters for the types to represent states
+(S) and actions (A). Common interfaces are defined by `SearchForActions` and `SearchForStates`.
 Most of the concrete algorithms implement both of them. Many search algorithms are basically
 queue-based algorithms. They construct a tree of nodes which represents the
 possible sequences of actions and the corresponding resulting states. A queue
@@ -47,6 +48,6 @@ states (e.g. in a local search strategy) based on nodes makes sense, too.
 Nodes do not necessary increase space complexity as long as parent links can
 be switched off. However, by switching on parent links, those algorithms can
 be turned into search for actions algorithms (though the resulting paths will
-seldom be optimal). Additionally, the common node
-expander interface unifies progress tracing for all search algorithms (just
-add a node listener to get notifications about expanded nodes).
+seldom be optimal). Additionally, the common node expander component unifies
+progress tracking for all search algorithms. It informs all registered node
+listener about expanded nodes.
