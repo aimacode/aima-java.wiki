@@ -5,7 +5,7 @@ The following UML class diagram gives an overview about the most important class
 ![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/SearchFramework-CD.png)
 
 All classes and interfaces are generic. They use type parameters for the types to represent states
-(S) and actions (A). Common interfaces are defined by `SearchForActions` and `SearchForStates`.
+`S` and actions `A`. Common interfaces are defined by `SearchForActions` and `SearchForStates`.
 Most of the concrete algorithms implement both of them. Many search algorithms are basically
 queue-based algorithms. They construct a tree of nodes which represents the
 possible sequences of actions and the corresponding resulting states. A queue
