@@ -71,7 +71,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * `IntegratedAppBuilder`: Register command line demos and FX demo applications and let the builder create a common
 menu-based starter for all those demos.
 
-   * `SimulationPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
+   * `TaskExecutionPaneBuilder`: Define logical elements for your application (parameters, init and simulation method, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
 * _Visitor_
    * `OsmMap` method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
