@@ -29,8 +29,8 @@ The following instructions detail how to work with the provided projects:
 * [[Using Ant|AIMA3e Using Ant]] from the command line.
 
 Once you have everything setup correctly, example programs can be found in:<br>
-* aima-gui/src/main/java/aima/gui/applications/
+* aima-gui/src/main/java/aima/gui/fx/applications/
 * aima-gui/src/main/java/aima/gui/demo (for command line demos)
-* aimax-osm/src/main/java/aimax/osm/applications
+* aimax-osm/src/main/java/aimax/osm/gui/fx/applications
 
 
