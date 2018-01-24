@@ -61,7 +61,6 @@ To increase extendability and readability at the same time, Gang-of-Four design 
 
 * _Template Method_
    * In `AbstractEnvironment`, method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
-   * In `QueueSearch`, method `findNode`: Describe common queue-based search execution steps independent from details of different cycle-avoidance strategies.
    * In `IterativeDeepeningAlphaBetaSearch`, method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
    * In `AbstractBacktrackingSolver`, method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 * _Bridge_
