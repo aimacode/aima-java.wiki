@@ -1,7 +1,7 @@
 # Comments on architecture and design
 
 ## General goals
-Architecture and design decisions within AIMA3e are driven by the follwing design goals:
+Architecture and design decisions within AIMA3e are driven by the following design goals:
 
 1. Algorithms should semanically be implemented as close as possible to the textbook.
 
