@@ -3,7 +3,7 @@
 ## General goals
 Architecture and design decisions within AIMA3e are driven by the following design goals:
 
-1. Algorithms should semanically be implemented as close as possible to the textbook.
+1. Algorithms should semantically be implemented as close as possible to the textbook.
 
 2. The design should be flexible and extendable. A wide range of experiments with existing algorithms should be supported as well as experiments with own extensions / variants of existing algorithms. 
 
