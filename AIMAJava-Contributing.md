@@ -1,6 +1,6 @@
 # Contributing to aima-java
 
-*NOTE:* First have a look at the code to get a feel for the style. Then check out the [issues](https://github.com/aimacode/aima-java/issues) and find one you want to work on, or the [index of algorithms](https://github.com/aimacode/aima-java/blob/AIMA3e/README.md#index-of-implemented-algorithms) to find one you would like to add. If you would then like to get involved and contribute to the project, please email me (Ciaran) at ctjoreilly@gmail.com so I can assist and coordinate efforts. This goes for [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) students as well as others. 
+*NOTE:* First have a look at the code to get a feel for the style. Then check out the [issues](https://github.com/aimacode/aima-java/issues) and find one you want to work on, or the [index of algorithms](https://github.com/aimacode/aima-java/blob/AIMA3e/README.md#index-of-implemented-algorithms) to find one you would like to add. If you would then like to get involved and contribute to the project, please email me (Peter) at peter@norvig.com so I can assist and coordinate efforts. This goes for [Google Summer of Code](https://summerofcode.withgoogle.com/organizations/5663121491361792/) students as well as others. 
 
 ## General Guidelines
 * If you find any defects/bugs or feel that something new should be added to the project, please follow GitHub's guidelines for [reviewing or submitting issues](https://help.github.com/articles/about-pull-requests/).
