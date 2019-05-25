@@ -8,4 +8,4 @@ The following sequence diagram shows the most important simulation steps.
 
 ![AbstractEnvironment step sequence diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AbstractEnvironmentStep-SD.png)
 
-Domain-specific examples of concrete implementations can be found in other packages, e.g. `aima.core.environment.vacuum`.
+Domain-specific examples of agent and environment implementations can be found in other packages, e.g. `aima.core.environment.vacuum`. The AIMA-GUI project contains many graphical applications and command-line demos which support experiments with all kinds of agents. The demo package provides a good starting point (see [here](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-gui/src/main/java/aima/gui/demo/agent).
