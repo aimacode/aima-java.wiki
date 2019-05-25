@@ -4,7 +4,7 @@ AIMA3e does not force developers to use special classes to implement agents and 
 
 ![Agent framework classdiagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AgentFramework-CD.png)
 
-The following sequence diagram shows the most important simulation steps.
+The following sequence diagram shows how environment and agents collaborate during one simulation step.
 
 ![AbstractEnvironment step sequence diagram](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/AbstractEnvironmentStep-SD.png)
 
