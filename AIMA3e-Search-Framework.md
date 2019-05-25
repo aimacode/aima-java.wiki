@@ -5,7 +5,7 @@ The following UML class diagram gives an overview about the most important class
 ![Class Diagram Search Framework](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/SearchFramework-CD.png)
 
 All classes and interfaces are generic. They use type parameters for the types to represent states
-`S` and actions `A`. Common interfaces are defined by `SearchForActions` and `SearchForStates`.
+`S` and actions `A`. Common interfaces are defined by [SearchForActions](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/SearchForActions.java) and [SearchForStates](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/SearchForStates.java).
 Most of the concrete algorithms implement both of them. Many search algorithms are basically
 queue-based algorithms. They construct a tree of nodes which represents the
 possible sequences of actions and the corresponding resulting states. A queue
@@ -22,14 +22,14 @@ stuck in loops.
 
 To support arbitrary combinations of different strategies for (A) and (B),
 the bridge pattern is used here. Different abstractions of search (so called
-search strategies) are provided as specializations of `QueueBasedSearch`. They
-delegate the work of controlling the actual search to some `QueueSearch` implementation.
+search strategies) are provided as specializations of [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java). They
+delegate the work of controlling the actual search to some [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java) implementation.
 Abstract class `QueueSearch` relies on the template method design pattern. The template method
 `findNode` is shared by most subclasses. It calls primitive operations for accessing
 the frontier. Those primitive operations are provided by the concrete `QueueSearch` implementations,
-especially by `TreeSearch`, `GraphSearch`, and `BidirectionalSearch`. 
+especially by [TreeSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/TreeSearch.java), [GraphSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/GraphSearch.java), and [BidirectionalSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/BidirectionalSearch.java). 
 
-The following sequence diagram shows that the only special responsibility of `UniformCostSearch`
+The following sequence diagram shows that the only special responsibility of [UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/uninformed/UniformCostSearch.java)
 is to create a priority queue with a comparator, which sorts nodes with respect to their path costs.
 The `findActions` implementation is the same for all `QueueBasedSearch` algorithms. It clears the queue,
 delegated the seach to some `QueueSearch` implementation and translates the resulting node into a
@@ -38,7 +38,7 @@ sequence of actions.
 ![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/UniformCostSearch-SD.png)
 
 In this framework, all search strategies explore the search space by expanding
-nodes. A central `NodeExpander` class is used for
+nodes. A central [NodeExpander](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeExpander.java) class is used for
 his purpose. The default implementation should work for most purposes, but
 it is possible to equip search algorithms with specialized versions (e.g.
 which modify path cost computation - extra costs for moving direction changes).
