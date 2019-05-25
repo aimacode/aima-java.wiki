@@ -2,7 +2,7 @@
 
 The GUI FX framework is part of the _aima-gui_ sub-project and consists of the package `aima.gui.fx` and its sub-packages. The _aimax-osm_ sub-project uses it for the FX versions of the map applications.
 
-The framework provides demonstration applications for algorithms from the core project based on the JavaFX platform and supports the development of this kind of applications. Demo applications can be started as stand-alone applications and also within an integrated application. The first example shows an application which demonstrates how different CSP algorithms solve the N-Queens problem. It was started as stand-alone application.
+The framework provides demonstration applications for algorithms from the core project based on the JavaFX platform and supports the development of this kind of applications. Demo applications can be started as stand-alone applications and also within an integrated application. The first figure shows the [NQueensCspApp](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/applications/search/NQueensCspApp.java) application which demonstrates how different CSP algorithms solve the N-Queens problem. It was started as stand-alone application.
 
 ![NQueensCspApp Demo Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/NQueensCspApp.png)
 
