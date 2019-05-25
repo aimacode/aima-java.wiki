@@ -54,3 +54,11 @@ be turned into search for actions algorithms (though the resulting paths will
 seldom be optimal). Additionally, the common node expander component unifies
 progress tracking for all search algorithms. It informs all registered node
 listener about expanded nodes.
+
+A [SimpleProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java) is an agent which is based on search. It
+reasons about sequences of actions leading to a goal state, makes a plan, and
+then executes it. The [ProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java) is a generalized version
+which can react to unforseen events. An example of such an agent is the [MapAgent]
+(https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/MapAgent.java)
+which tries to find the shortest path from the current location to a goal location
+based on map information (see e.g. [MapAgentDemo](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/demo/agent/MapAgentDemo.java) how to use it). 
