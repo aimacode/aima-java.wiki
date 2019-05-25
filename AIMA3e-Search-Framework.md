@@ -1,6 +1,6 @@
 # About the design of the search framework
 
-Search is about finding paths from an initial state to a goal state. The state space is defined by some problem formulation. In this framework, concrete problems can be described by implementing the general interface [Problem](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/problem/Problem.java) or by providing implementations of the required functional interfaces to the constructor of class [GeneralProblem](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/problem/GeneralProblem.java). 
+Search is about finding paths from an initial state to a goal state. The state space is defined by some problem formulation. In this framework, concrete problems can be described by implementing the general interface [Problem](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/problem/Problem.java) or by providing implementations of the required functional interfaces to the constructor of class [GeneralProblem](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/problem/GeneralProblem.java) (e.g. [BidirectionalEightPuzzleProblem](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/eightpuzzle/BidirectionalEightPuzzleProblem.java)). 
 
 The following UML class diagram gives an overview of the AIMA3e search algorithm implementations:
 
