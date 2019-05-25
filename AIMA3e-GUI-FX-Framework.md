@@ -6,7 +6,7 @@ The framework provides demonstration applications for algorithms from the core p
 
 ![NQueensCspApp Demo Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/NQueensCspApp.png)
 
-The second figure shows a window which integrates several applications and provides a menu to choose one of them. The currently selected application (the [ExtendedRouteFindingAgentOsmApp](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/gui/fx/applications/ExtendedRouteFindingAgentOsmApp.java)) can be seen in the main pane. It is a map application which demonstrates how different search algorithms explore the state space when solving a routing problem.
+The second figure shows the [IntegratedAimaOsmFxApp](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/gui/fx/IntegratedAimaOsmFxApp.java). It shows a window which integrates several applications and provides a menu to choose one of them. The currently selected application (the [ExtendedRouteFindingAgentOsmApp](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/gui/fx/applications/ExtendedRouteFindingAgentOsmApp.java)) can be seen in the main pane. It is a map application which demonstrates how different search algorithms explore the state space when solving a routing problem.
 
 ![IntegratedAimaOsmFxApp.png
  Integrated Application](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/uml/IntegratedAimaOsmFxApp.png
