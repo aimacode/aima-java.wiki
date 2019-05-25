@@ -90,6 +90,7 @@ step by step by means of a debugger might have more chances of success. Command 
 More detailed design documentation can be found at the following pages: 
 * [[About the design of the agent framework|AIMA3e Agent Framework]]
 * [[About the design of the search framework|AIMA3e Search Framework]]
+* [[About the design of the CSP package|AIMA3e CSP Package]]
 * [[About the design of the GUI FX framework|AIMA3e GUI FX Framework]]
 
 
