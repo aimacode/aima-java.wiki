@@ -18,5 +18,6 @@
 * [[Comments on architecture & design|AIMA3e Architecture and Design]]
     * [[About the design of the agent framework|AIMA3e Agent Framework]]
     * [[About the design of the search framework|AIMA3e Search Framework]]
+    * [[About the design of the CSP package|AIMA3e Search Framework]]
     * [[About the design of the GUI FX framework|AIMA3e GUI FX Framework]]
  
