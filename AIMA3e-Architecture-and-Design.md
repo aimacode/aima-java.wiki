@@ -63,6 +63,10 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * In `AbstractEnvironment`, method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
    * In `IterativeDeepeningAlphaBetaSearch`, method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
    * In `AbstractBacktrackingSolver`, method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
+
+* _Strategy_
+  * In `FlexibleBacktrackingSolver`: Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
+
 * _Bridge_
    * In `QueueBasedSearch`: Separate node priorization from controlling search execution. 
 
