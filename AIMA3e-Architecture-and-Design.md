@@ -67,7 +67,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * In [AbstractBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/AbstractBacktrackingSolver.java), method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 
 * _Factory Method_
-   * In [IntegrableApplication](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java), method `createRootPane`: Provide general infrastructure for and application and delegate the construction of the root pane content of an application to subclasses. Here, method `start` is also an example of a template method.
+   * In [IntegrableApplication](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java), method `createRootPane`: Provide general infrastructure for and application and delegate the construction of the root pane content to subclasses. Here, method `start` is also an example of a template method.
 
 * _Strategy_
   * In [FlexibleBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/FlexibleBacktrackingSolver.java): Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
