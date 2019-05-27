@@ -81,6 +81,9 @@ menu-based starter for all those demos.
 
    * [TaskExecutionPaneBuilder](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/TaskExecutionPaneBuilder.java): Define logical elements for your application (parameters, methods for initialization and running the task, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
+* _Adapter_
+   * [MapAdapter](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java): Provides a simple [Map](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/Map.java) implementation for a complex Open Street Map based [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java) and by that makes real-world data available for core [MapAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/MapAgent.java)s.
+
 * _Visitor_
    * [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java) method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
