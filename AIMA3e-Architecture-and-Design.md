@@ -62,6 +62,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
 
 * _Template Method_
    * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
+   * In [SimpleProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java), method `execute`: Provide a general implementation for (offline) problem solving and let subclasses decide, how to formulate a goal and a problem, and which search algorithm to use.
    * In [IterativeDeepeningAlphaBetaSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/adversarial/IterativeDeepeningAlphaBetaSearch.java), method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
    * In [AbstractBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/AbstractBacktrackingSolver.java), method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 
