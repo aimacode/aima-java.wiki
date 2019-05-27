@@ -56,28 +56,29 @@ Additionally, special endings are used for names of runnable classes with a stat
 To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
 
 * _Observer_
-   * In `AbstractEnvironment`, method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete view implementations.
-   * In `NodeExpander` (part of every search implementation): Inform interested listeners about expand calls (e.g. for progress visualization) without becoming dependent on the concrete listener implementations.
+   * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete view implementations.
+   * In [NodeExpander](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeExpander.java) (part of every search implementation): Inform interested listeners about expand calls (e.g. for progress visualization) without becoming dependent on the concrete listener implementations.
+   * In [CspSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/CspSolver.java): Support progress analysis and visualization.
 
 * _Template Method_
-   * In `AbstractEnvironment`, method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
+   * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
    * In `IterativeDeepeningAlphaBetaSearch`, method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
-   * In `AbstractBacktrackingSolver`, method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
+   * In [AbstractBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/AbstractBacktrackingSolver.java), method `recursiveBackTrackingSearch`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 
 * _Strategy_
-  * In `FlexibleBacktrackingSolver`: Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
+  * In [FlexibleBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/FlexibleBacktrackingSolver.java): Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
 
 * _Bridge_
-   * In `QueueBasedSearch`: Separate node priorization from controlling search execution. 
+   * In [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java), [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java): Separate node priorization from controlling search execution. 
 
 * _Builder_
-   * `IntegratedAppBuilder`: Register command line demos and FX demo applications and let the builder create a common
+   * [IntegratedAppBuilder](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegratedAppBuilder.java): Register command line demos and FX demo applications and let the builder create a common
 menu-based starter for all those demos.
 
-   * `TaskExecutionPaneBuilder`: Define logical elements for your application (parameters, methods for initialization and running the task, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
+   * [TaskExecutionPaneBuilder](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/TaskExecutionPaneBuilder.java): Define logical elements for your application (parameters, methods for initialization and running the task, state view) on a high level of abstraction and let the builder do the rest (create panes and controls, arrange the elements, ...).
 
 * _Visitor_
-   * `OsmMap` method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
+   * [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java) method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
 
 ## Understanding the design
