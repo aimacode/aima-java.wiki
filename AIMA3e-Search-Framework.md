@@ -53,7 +53,7 @@ be switched off. However, by switching parent links on, those algorithms can
 be turned into search for actions algorithms (though the resulting paths will
 seldom be optimal). Additionally, the common node expander component unifies
 progress tracking for all search algorithms. It informs all registered node
-listener about expanded nodes. This common infrastructure makes it easy, to
+listener about expanded nodes. This common infrastructure makes it easy to
 compare the performance of different algorithms based on the same example
 problem (see e.g. [NQueensDemo](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/demo/search/NQueensDemo.java)).
 
