@@ -49,11 +49,13 @@ sequence is obtained by following parent links to the root after a goal state
 node was found. Defining search for
 states (e.g. in a local search strategy) based on nodes makes sense, too.
 Nodes do not necessary increase space complexity as long as parent links can
-be switched off. However, by switching on parent links, those algorithms can
+be switched off. However, by switching parent links on, those algorithms can
 be turned into search for actions algorithms (though the resulting paths will
 seldom be optimal). Additionally, the common node expander component unifies
 progress tracking for all search algorithms. It informs all registered node
-listener about expanded nodes.
+listener about expanded nodes. This common infrastructure makes it easy, to
+compare the performance of different algorithms based on the same example
+problem (see e.g. [NQueensDemo](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/demo/search/NQueensDemo.java)).
 
 A [SimpleProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java) is an agent which is based on search. It
 reasons about sequences of actions leading to a goal state, makes a plan, and
