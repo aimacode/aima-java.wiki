@@ -40,8 +40,8 @@ sequence of actions.
 ![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/UniformCostSearch-SD.png)
 
 In this framework, all search strategies explore the search space by expanding
-nodes. A central [NodeExpander](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeExpander.java) class is used for
-his purpose. The default implementation should work for most purposes, but
+nodes. A [NodeFactory](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeFactory.java) class provides base functionality for node creation and successor computation. 
+The default implementation should work for most purposes, but
 it is possible to equip search algorithms with specialized versions (e.g.
 which modify path cost computation - extra costs for moving direction changes).
 The node structure is needed when searching for sequences of actions. The reverse
@@ -51,7 +51,7 @@ states (e.g. in a local search strategy) based on nodes makes sense, too.
 Nodes do not necessary increase space complexity as long as parent links can
 be switched off. However, by switching parent links on, those algorithms can
 be turned into search for actions algorithms (though the resulting paths will
-seldom be optimal). Additionally, the common node expander component unifies
+seldom be optimal). Additionally, the common node factory component unifies
 progress tracking for all search algorithms. It informs all registered node
 listener about expanded nodes. This common infrastructure makes it easy to
 compare the performance of different algorithms based on the same example
