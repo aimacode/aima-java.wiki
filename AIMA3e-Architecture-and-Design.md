@@ -91,7 +91,7 @@ map renderers and export modules.
 
 ### General comment
 
-As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid approach of studying code and code documentation together with watching execution step by step by means of a debugger might have more chances of success. Command line demos (package [demo](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-gui/src/main/java/aima/gui/demo)) and unit tests (in package [unit](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-core/src/test/java/aima/test/core/unit)) are good starting points. Breakpoints help to reach interesting execution phases quickly. 
+As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid approach of studying code and code documentation together with watching execution step by step by means of a debugger might have more chances of success. Command line demos (see package [demo](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-gui/src/main/java/aima/gui/demo)) and unit tests (see package [unit](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-core/src/test/java/aima/test/core/unit)) are good starting points. Breakpoints help to reach interesting execution phases quickly. 
 
 
 ### Comments on design decisions for special parts of the software
