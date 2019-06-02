@@ -57,7 +57,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
 
 * _Observer_
    * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete listener implementations.
-   * In [NodeFactory](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeFactory.java) (part of every search implementation): Inform interested listeners about expand calls (e.g. for progress visualization) without becoming dependent on the concrete listener implementations.
+   * In [NodeFactory](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeFactory.java) (part of every search implementation): Inform interested listeners about `getSuccessors` calls (e.g. for progress visualization) without becoming dependent on the concrete listener implementations.
    * In [CspSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/CspSolver.java): Support progress analysis and visualization.
 
 * _Template Method_
