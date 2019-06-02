@@ -56,7 +56,7 @@ Additionally, special endings are used for names of runnable classes with a stat
 To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
 
 * _Observer_
-   * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete view implementations.
+   * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete listener implementations.
    * In [NodeExpander](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/NodeExpander.java) (part of every search implementation): Inform interested listeners about expand calls (e.g. for progress visualization) without becoming dependent on the concrete listener implementations.
    * In [CspSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/CspSolver.java): Support progress analysis and visualization.
 
@@ -91,9 +91,7 @@ map renderers and export modules.
 
 ### General comment
 
-As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid
-approach of studying code and code documentation (especially on package level) together with watching execution
-step by step by means of a debugger might have more chances of success. Command line demos and unit tests are good starting points. Breakpoints help to reach interesting execution phases quickly. 
+As an extensive study of taxonomies of animals will not necessarily lead to a good understanding of a living ecosystem, understanding complex object-oriented software by just code reading is difficult, too. A hybrid approach of studying code and code documentation together with watching execution step by step by means of a debugger might have more chances of success. Command line demos (package [demo](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-gui/src/main/java/aima/gui/demo)) and unit tests (in package [unit](https://github.com/aimacode/aima-java/tree/AIMA3e/aima-core/src/test/java/aima/test/core/unit)) are good starting points. Breakpoints help to reach interesting execution phases quickly. 
 
 
 ### Comments on design decisions for special parts of the software
