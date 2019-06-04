@@ -84,6 +84,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * [MapAdapter](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java): Provide a simple [Map](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/Map.java) implementation for a complex Open Street Map based [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java) and by that make real-world data available for aima-core [MapAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/MapAgent.java)s.
 
 * _Visitor_
+   * In [Model](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/logic/propositional/kb/data/Model.java), method `isTrue(Sentence)`: Evaluate truth of different kinds of sentences without poluting sentence representation with evaluation code and without downcasts. 
    * In [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java), method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
 
