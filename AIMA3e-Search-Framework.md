@@ -19,18 +19,19 @@ a queue (A), and to use the queue to explore the search space (B). (A) is
 about prioritizing nodes, which can be done by time (e.g. first come first
 serve), by comparator, or by evaluation function. (B) is about controlling
 the simulated exploration of the search space based on a given queue data
-structure. This includes strategies for filtering nodes to avoid getting
-stuck in loops.
+structure. This includes strategies for filtering nodes to avoid repeated
+work or getting stuck in loops.
 
 To support arbitrary combinations of different strategies for (A) and (B),
 the bridge pattern is used here. Different abstractions of search (so called
 search strategies) are provided as specializations of [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java). They
-delegate the work of controlling the actual search to some [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java) implementation.
-Abstract class `QueueSearch` relies on the template method design pattern. The template method
-`findNode` is shared by most subclasses. It calls primitive operations for accessing
-the frontier. Those primitive operations are provided by the concrete `QueueSearch` implementations,
-especially by [TreeSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/TreeSearch.java), [GraphSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/GraphSearch.java), and [BidirectionalSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/BidirectionalSearch.java). 
+delegate the work of controlling the actual search to some [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java) implementation (a search execution strategy).
+The most important implementations are [TreeSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/TreeSearch.java), [GraphSearch4e](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/GraphSearch4e.java), and [BidirectionalSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/BidirectionalSearch.java). 
 
+Class `TreeSearch` relies on the template method design pattern. The template method
+`findNode` is shared by most subclasses. It calls primitive operations for accessing
+the frontier. By overriding the primitive methods `TreeSearch` can be turned into differend kindes of GraphSearch.
+ 
 The following sequence diagram shows that the only special responsibility of [UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/uninformed/UniformCostSearch.java)
 is to create a priority queue with a comparator, which sorts nodes with respect to their path costs.
 The `findActions` implementation is the same for all `QueueBasedSearch` algorithms. It clears the queue,
