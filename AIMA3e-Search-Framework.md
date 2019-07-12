@@ -35,7 +35,7 @@ the frontier. By overriding the primitive methods `TreeSearch` can be turned int
 The following sequence diagram shows that the only special responsibility of [UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/uninformed/UniformCostSearch.java)
 is to create a priority queue with a comparator, which sorts nodes with respect to their path costs.
 The `findActions` implementation is the same for all `QueueBasedSearch` algorithms. It clears the queue,
-delegated the seach to some `QueueSearch` implementation and translates the resulting node into a
+delegates the seach to some `QueueSearch` implementation and translates the resulting node into a
 sequence of actions.
 
 ![Sequence Diagram Search UniformCostSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/uml/UniformCostSearch-SD.png)
