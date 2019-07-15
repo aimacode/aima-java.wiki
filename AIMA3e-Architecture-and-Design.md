@@ -53,7 +53,7 @@ Additionally, special endings are used for names of runnable classes with a stat
 
 ### Design patterns
 
-To increase extendability and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
+To increase extendibility and readability at the same time, Gang-of-Four design patterns (see Design Patterns. Elements of Reusable Object-Oriented Software. Gamma et al.) are extensively used. Some examples are listed here:
 
 * _Observer_
    * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Inform interested views about changes in the environment without becoming dependent on the concrete listener implementations.
@@ -73,7 +73,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
   * In [FlexibleBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/FlexibleBacktrackingSolver.java): Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
 
 * _Bridge_
-   * In [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java), [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java): Separate node priorization from controlling search execution. 
+   * In [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java), [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java): Separate node prioritization from controlling search execution. 
 
 * _Builder_
    * [IntegratedAppBuilder](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegratedAppBuilder.java): Create an integrated demo application by registering classes of command line demos and FX demo applications and let a builder create a common menu-based starter for all those demos (e.g. [IntegratedAimaFxApp](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/applications/IntegratedAimaFxApp.java)).
@@ -84,7 +84,7 @@ To increase extendability and readability at the same time, Gang-of-Four design 
    * [MapAdapter](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java): Provide a simple [Map](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/Map.java) implementation for a complex Open Street Map based [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java) and by that make real-world data available for aima-core [MapAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/environment/map/MapAgent.java)s.
 
 * _Visitor_
-   * In [Model](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/logic/propositional/kb/data/Model.java), method `isTrue(Sentence)`: Evaluate truth of different kinds of sentences without poluting sentence representation with evaluation code and without downcasts. 
+   * In [Model](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/logic/propositional/kb/data/Model.java), method `isTrue(Sentence)`: Evaluate truth of different kinds of sentences without polluting sentence representation with evaluation code and without downcasts. 
    * In [OsmMap](https://github.com/aimacode/aima-java/blob/AIMA3e/aimax-osm/src/main/java/aimax/osm/data/OsmMap.java), method `visitEntities`: Give a wide range of processors access to the different map entities, e.g.
 map renderers and export modules.
 
