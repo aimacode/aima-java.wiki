@@ -62,15 +62,15 @@ To increase extendibility and readability at the same time, Gang-of-Four design 
 
 * _Template Method_
    * In [AbstractEnvironment](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/agent/impl/AbstractEnvironment.java), method `step`: Implement agent simulation independent of what the agent sees and how his actions change the state in a concrete environment.
-   * In [SimpleProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java), method `execute`: Provide a general implementation for (offline) problem solving and let subclasses decide, how to formulate a goal and a problem, and which search algorithm to use.
+   * In [SimpleProblemSolvingAgent](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/agent/SimpleProblemSolvingAgent.java), method `act`: Provide a general implementation for (offline) problem solving and let subclasses decide, how to formulate a goal and a problem, and which search algorithm to use.
    * In [IterativeDeepeningAlphaBetaSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/adversarial/IterativeDeepeningAlphaBetaSearch.java), method `makeDecision`: Provide a general game-independent implementation for making decisions in limited time and give room for tuning in specialized implementations.
-   * In [AbstractBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/AbstractBacktrackingSolver.java), method `backtrack`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
+   * In [AbstractBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/solver/AbstractBacktrackingSolver.java), method `backtrack`: Define a general backtracking strategy for CSPs independent from implementation details of heuristics and inference methods.
 
 * _Factory Method_
    * In [IntegrableApplication](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-gui/src/main/java/aima/gui/fx/framework/IntegrableApplication.java), method `createRootPane`: Provide general infrastructure for an application and delegate the construction of the root pane content to subclasses. Here, method `start` is also an example of a template method.
 
 * _Strategy_
-  * In [FlexibleBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/FlexibleBacktrackingSolver.java): Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
+  * In [FlexibleBacktrackingSolver](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/csp/solver/FlexibleBacktrackingSolver.java): Make algorithms for selecting variables, ordering domains, and inference easily exchangeable.
 
 * _Bridge_
    * In [QueueBasedSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/QueueBasedSearch.java), [QueueSearch](https://github.com/aimacode/aima-java/blob/AIMA3e/aima-core/src/main/java/aima/core/search/framework/qsearch/QueueSearch.java): Separate node prioritization from controlling search execution. 
